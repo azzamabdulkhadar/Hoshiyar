@@ -70,21 +70,21 @@ class AppPalette {
     darkSurfaceHigh: Color(0xFF1B3035),
   );
 
-  /// Deep emerald crystal, black matrix rock and cream beryl veins.
-  static const emerald = AppPalette(
-    id: 'emerald',
-    nameKey: 'pal_emerald',
-    primary: Color(0xFF0B7A4B),
-    primaryDark: Color(0xFF4CC38F),
-    deep: Color(0xFF064E3B),
-    accent: Color(0xFF8FD9B6),
-    gradient: [Color(0xFF064E3B), Color(0xFF0B7A4B), Color(0xFF6FCFA3)],
-    lightBg: Color(0xFFF6F4EC),
-    lightSurface: Color(0xFFFFFEFA),
-    lightHigh: Color(0xFFEBE8DB),
-    darkBg: Color(0xFF090E0B),
-    darkSurface: Color(0xFF131B16),
-    darkSurfaceHigh: Color(0xFF1D2922),
+  /// Blue tang: electric royal blue, deep navy and reef-teal water on pale foam.
+  static const blueTang = AppPalette(
+    id: 'blue_tang',
+    nameKey: 'pal_blue_tang',
+    primary: Color(0xFF1F4FD8),
+    primaryDark: Color(0xFF6C97FF),
+    deep: Color(0xFF0A1F5C),
+    accent: Color(0xFF14B8C8),
+    gradient: [Color(0xFF0A1F5C), Color(0xFF1F57E6), Color(0xFF18C2D8)],
+    lightBg: Color(0xFFEEF4FB),
+    lightSurface: Color(0xFFFBFDFF),
+    lightHigh: Color(0xFFE0E9F5),
+    darkBg: Color(0xFF060F24),
+    darkSurface: Color(0xFF0E1A38),
+    darkSurfaceHigh: Color(0xFF17294D),
   );
 
   /// Leaf sheep sea slug: leaf green, shallow reef aqua and soft cream.
@@ -104,24 +104,7 @@ class AppPalette {
     darkSurfaceHigh: Color(0xFF1E3326),
   );
 
-  /// Spirulina: blue-green teal filaments and alkaline pond water.
-  static const spirulina = AppPalette(
-    id: 'spirulina',
-    nameKey: 'pal_spirulina',
-    primary: Color(0xFF0E7C86),
-    primaryDark: Color(0xFF4FD1C5),
-    deep: Color(0xFF0A5C4E),
-    accent: Color(0xFF5FD3E0),
-    gradient: [Color(0xFF0A5C4E), Color(0xFF0E8F94), Color(0xFF5FD3E0)],
-    lightBg: Color(0xFFECF7F7),
-    lightSurface: Color(0xFFFFFFFF),
-    lightHigh: Color(0xFFDDEEEE),
-    darkBg: Color(0xFF061717),
-    darkSurface: Color(0xFF0D2525),
-    darkSurfaceHigh: Color(0xFF153434),
-  );
-
-  static const all = [hoshiyar, abalone, emerald, leafSlug, spirulina];
+  static const all = [hoshiyar, abalone, blueTang, leafSlug];
 
   static AppPalette byId(String? id) =>
       all.firstWhere((p) => p.id == id, orElse: () => hoshiyar);
